@@ -19,22 +19,13 @@
 
 ## 👨‍💻 About Me
 
-```java
-public class Dhyansanthosh {
+## 👨‍💻 About Me
 
-    private String role = "Java Backend Developer | Embedded Systems Developer | AI & ML Enthusiast";
-    private String[] currentFocus = {"Spring Boot", "AI Agents", "Embedded Systems", "System Design"};
-    private boolean opentoWork = true;
-
-    public String getSummary() {
-        return "Engineering student passionate about designing scalable backend " +
-               "applications, intelligent AI-powered solutions, embedded systems, " +
-               "and IoT applications. I enjoy solving real-world problems by combining " +
-               "Java backend development, AI, embedded programming, and modern web " +
-               "technologies — continuously learning and building industry-level projects.";
-    }
-}
-```
+- 🎓 Engineering student passionate about designing scalable backend applications, intelligent AI-powered solutions, embedded systems, and IoT applications
+- 💡 I enjoy solving real-world problems by combining Java backend development, AI, embedded programming, and modern web technologies
+- 🚀 Continuously learning and building industry-level projects
+- 🔭 Currently focused on: Spring Boot, AI Agents, Embedded Systems, and System Design
+- 🟢 Open to work opportunities
 
 <br/>
 
