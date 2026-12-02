@@ -1,195 +1,299 @@
+<!-- ===================== HEADER ===================== -->
 <div align="center">
 
-<!-- Typing SVG Header -->
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=2EA3F7&center=true&vCenter=true&width=650&lines=Hi+there%2C+I'm+Dhyan+Santhosh+%F0%9F%91%8B;Java+Backend+Developer;Embedded+Systems+Developer;AI+%26+Machine+Learning+Enthusiast" alt="Typing SVG" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A192F,50:0077B6,100:00D4FF&height=230&section=header&text=Dhyan%20Santhosh&fontSize=54&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Embedded%20Systems%20%7C%20Firmware%20Engineering%20%7C%20AI-Enabled%20Hardware&descAlignY=60&descSize=18" alt="Dhyan Santhosh - Embedded Systems | Firmware Engineering | AI-Enabled Hardware" width="100%"/>
+
+<a href="https://github.com/Dhyansanthosh">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1200&color=00D4FF&center=true&vCenter=true&width=720&height=45&lines=Hi%2C+I'm+Dhyan+Santhosh.;Electronics+and+Communication+Engineering+Student;Embedded+Systems+Developer;Firmware+Engineering+Enthusiast;AI+%2B+Embedded+Systems" alt="Typing animation" />
 </a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2EA3F7,100:6C63FF&height=200&section=header&text=Dhyan%20Santhosh&fontSize=48&fontColor=ffffff&fontAlignY=35&desc=Building%20Scalable%20Backends%20%7C%20Intelligent%20AI%20%7C%20Embedded%20Systems&descAlignY=55&descSize=16&animation=fadeIn" width="100%"/>
+<br/><br/>
 
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=Dhyansanthosh&label=Profile%20Views&color=2ea3f7&style=for-the-badge" alt="Profile Views"/>
-<img src="https://img.shields.io/github/followers/Dhyansanthosh?label=Followers&style=for-the-badge&logo=github&color=2ea3f7" alt="Followers"/>
-<img src="https://img.shields.io/badge/Open%20to-Work-success?style=for-the-badge&logo=handshake&logoColor=white" alt="Open to Work"/>
+![ECE](https://img.shields.io/badge/ECE-Sri%20Eshwar%20College%20of%20Engineering-0077B6?style=for-the-badge&labelColor=0A192F)
+![Year](https://img.shields.io/badge/B.E.-Class%20of%202028-00D4FF?style=for-the-badge&labelColor=0A192F)
+![Focus](https://img.shields.io/badge/Focus-Embedded%20%7C%20Firmware%20%7C%20IoT-0077B6?style=for-the-badge&labelColor=0A192F)
 
 </div>
-
-<br/>
-
-
-## 👨‍💻 About Me
-
-- 🎓 Engineering student passionate about designing scalable backend applications, intelligent AI-powered solutions, embedded systems, and IoT applications
-- 💡 I enjoy solving real-world problems by combining Java backend development, AI, embedded programming, and modern web technologies
-- 🚀 Continuously learning and building industry-level projects
-- 🔭 Currently focused on: Spring Boot, AI Agents, Embedded Systems, and System Design
-- 🟢 Open to work opportunities
-
-<br/>
-
-## 🛠️ Tech Stack
-
-**Programming Languages**
-
-<img src="https://skillicons.dev/icons?i=java,python,js,c,cpp,mysql,html,css" alt="Languages"/>
-
-**Backend Development**
-
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Spring Security](https://img.shields.io/badge/Spring%20Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white)
-![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
-![REST API](https://img.shields.io/badge/REST%20APIs-FF6C37?style=for-the-badge&logo=fastapi&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
-
-**Frontend Development**
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-
-**Databases**
-
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
-![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
-
-**AI & Machine Learning**
-
-![AI Agents](https://img.shields.io/badge/AI%20Agents-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-FF6F00?style=for-the-badge&logo=openai&logoColor=white)
-![OCR](https://img.shields.io/badge/OCR-4285F4?style=for-the-badge&logo=googlelens&logoColor=white)
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Deep Learning](https://img.shields.io/badge/Deep%20Learning-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-
-**Embedded Systems & IoT**
-
-![Embedded C](https://img.shields.io/badge/Embedded%20C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
-![ESP8266](https://img.shields.io/badge/ESP8266-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
-![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white)
-![MQTT](https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=mqtt&logoColor=white)
-![UART](https://img.shields.io/badge/UART%20Communication-333333?style=for-the-badge&logo=serverfault&logoColor=white)
-![Sensors](https://img.shields.io/badge/Sensor%20Integration-1F6F43?style=for-the-badge&logo=googlenearby&logoColor=white)
-
-**Dev Tools & Platforms**
-
-<img src="https://skillicons.dev/icons?i=git,github,docker,linux,postman,vscode,idea" alt="Tools"/>
-
-<br/>
-
-## 🚀 Featured Projects
-
-### 💰 [FinanceAI](https://github.com/Dhyansanthosh/FinanceAI)
-> AI-powered financial assistant built with Spring Boot, React, MySQL, and AI Agents.
-
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=flat-square&logo=mysql&logoColor=white)
-![AI Agents](https://img.shields.io/badge/AI%20Agents-412991?style=flat-square&logo=openai&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
-
-**Key Features:**
-- 🔐 Identity Verification
-- 📊 Loan Eligibility Assessment
-- ⚠️ Risk Analysis
-- 🧮 EMI Calculator
-- 🧠 Explainable AI
-- 💬 AI Chat Assistant
-- 🔑 JWT Authentication
 
 ---
 
-### 🌦️ [EnviroSense](https://github.com/Dhyansanthosh/EnviroSense)
-> IoT-based environmental monitoring system built using Raspberry Pi, Spring Boot, React, MariaDB, and embedded devices.
+## About Me
 
-![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white)
+I am a third-year Electronics and Communication Engineering student at **Sri Eshwar College of Engineering, Coimbatore** (CGPA 7.8/10, graduating 2028). I build embedded systems where firmware, sensors, communication protocols and software meet, and I enjoy debugging problems at the hardware-software boundary.
 
-**Key Features:**
-- 🌡️ Weather Monitoring
-- 🌫️ Air Quality Monitoring
-- 💨 Wind Speed & Direction Tracking
-- 🌧️ Rain Detection
-- 📡 Embedded Device Communication
-- 🔗 REST API Integration
-- 📈 Interactive Dashboard
+My recent work includes:
 
-<br/>
+- ESP32-based data acquisition and firmware modification
+- UART, Ethernet and TCP communication, plus FFT-based signal validation
+- Sensor-validated AI systems that combine computer vision with physical hardware checks
 
-## 📈 GitHub Analytics
+I am building toward a specialization in **Embedded Systems and Firmware Engineering**, with further study in Embedded Systems and AI.
+
+**Looking for:** Embedded / Firmware Engineering internships and core ECE opportunities.
+
+---
+
+## Core Technical Skills
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Dhyansanthosh&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dhyansanthosh&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Dhyansanthosh&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+<img src="https://skillicons.dev/icons?i=c,cpp,arduino,py,raspberrypi,opencv,linux,git,github&theme=dark" alt="Core skills" />
 
 </div>
 
+| Area | Skills |
+|------|--------|
+| **Languages** | Embedded C, C++, Python (hardware integration and automation) |
+| **Microcontrollers** | ESP32, ESP32-S2, ESP8266, Arduino (including MKR WiFi 1010) |
+| **Platforms** | Raspberry Pi 4 |
+| **Hardware integration** | Sensor interfacing, load cells (HX711), IR sensors, servo control, TFT displays, microphone modules |
+| **Tools** | Git, GitHub, Linux |
+
+<sub>Supporting software skills: Java, JavaScript, Spring Boot, React, REST APIs, MySQL, MariaDB, SQLite. Used where a project needed a dashboard, backend or database.</sub>
+
+---
+
+## Embedded Hardware and Communication Protocols
+
 <div align="center">
 
-### 📊 Contribution Graph
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Dhyansanthosh&theme=react-dark&hide_border=true" alt="Contribution Graph" width="100%"/>
+![UART](https://img.shields.io/badge/UART-Hands--on-0077B6?style=for-the-badge&labelColor=0A192F)
+![TCP/IP](https://img.shields.io/badge/TCP%2FIP-Socket%20Communication-0077B6?style=for-the-badge&labelColor=0A192F)
+![Ethernet](https://img.shields.io/badge/Ethernet-W5500%20%7C%20ESP32-0077B6?style=for-the-badge&labelColor=0A192F)
+![SPI](https://img.shields.io/badge/SPI-Fundamentals-1D4E89?style=for-the-badge&labelColor=0A192F)
+![I2C](https://img.shields.io/badge/I2C-Fundamentals-1D4E89?style=for-the-badge&labelColor=0A192F)
 
 </div>
 
-<br/>
+| Protocol / Interface | Where I have used it |
+|----------------------|----------------------|
+| **UART / Serial** | Python-to-ESP32 control in GreenVision RVM; hardware-to-PC data transfer and debugging at CSIR-CSIO |
+| **TCP/IP, sockets** | TCP socket communication on port 5001 for binary waveform transfer (CSIR-CSIO) |
+| **Ethernet** | UART-to-Ethernet conversion on ESP32 (CSIR-CSIO); W5500 module in EnviroSense |
+| **SPI / I2C** | Fundamentals and peripheral interfacing |
 
-## 🏆 GitHub Trophies
+---
+
+## AI + Embedded Systems
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=Dhyansanthosh&theme=darkhub&no-frame=true&row=1&column=7" alt="GitHub Trophies"/>
+![YOLO](https://img.shields.io/badge/YOLO-Object%20Detection-00D4FF?style=for-the-badge&labelColor=0A192F)
+![OpenCV](https://img.shields.io/badge/OpenCV-Camera%20Integration-0077B6?style=for-the-badge&logo=opencv&logoColor=white&labelColor=0A192F)
+![ML](https://img.shields.io/badge/Machine%20Learning-Fundamentals-1D4E89?style=for-the-badge&labelColor=0A192F)
 
 </div>
 
-<br/>
+I focus on systems where AI output is **validated by physical sensor data** rather than trusted on its own.
 
-## 📚 Currently Learning
+- **Computer vision:** YOLO object detection and OpenCV camera integration
+- **Sensor-based validation:** combining camera predictions with weight and IR sensor readings
+- **Signal processing and ML:** FFT-based vibration analysis; CNN-based respiratory sound classification
+- **Edge AI:** studying deployment of models closer to hardware (see *Currently Learning*)
 
-![Microservices](https://img.shields.io/badge/Microservices-FF6F00?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![System Design](https://img.shields.io/badge/System%20Design-4A90E2?style=for-the-badge&logo=systemd&logoColor=white)
-![Distributed Systems](https://img.shields.io/badge/Distributed%20Systems-6C63FF?style=for-the-badge&logo=apachekafka&logoColor=white)
-![Computer Vision](https://img.shields.io/badge/Computer%20Vision-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![Deep Learning](https://img.shields.io/badge/Deep%20Learning-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+---
 
-<br/>
+## Internship Experience
+
+### Summer Intern, CSIR-CSIO (Chennai Centre)
+**18 May 2026 – 17 July 2026**
+
+**Project 1: ESP32-S2 Vibration Analysis System**
+- Developed an ESP32-S2-based vibration monitoring system with vibration data acquisition
+- Integrated hardware communication with a Python-based monitoring application
+- Used FFT-based signal analysis for vibration validation
+- Worked on serial communication and hardware debugging
+
+**Project 2: UART-to-Ethernet Converter**
+- Modified ESP32 firmware for UART-to-Ethernet communication
+- Implemented and tested TCP socket communication on port 5001
+- Transferred binary waveform data using a custom communication protocol
+- Debugged UART, Ethernet, serial and network communication issues
 
 <div align="center">
 
-## 💭 Quote
-
-> *"The best way to predict the future is to build it."*
+![Firmware](https://img.shields.io/badge/ESP32%20Firmware-0077B6?style=flat-square&labelColor=0A192F)
+![UART](https://img.shields.io/badge/UART-0077B6?style=flat-square&labelColor=0A192F)
+![TCP](https://img.shields.io/badge/TCP%20Sockets-0077B6?style=flat-square&labelColor=0A192F)
+![FFT](https://img.shields.io/badge/FFT-0077B6?style=flat-square&labelColor=0A192F)
+![Python](https://img.shields.io/badge/Python-0077B6?style=flat-square&logo=python&logoColor=white&labelColor=0A192F)
 
 </div>
 
-<br/>
+---
 
-## 🤝 Connect With Me
+## Featured Engineering Projects
+
+### GreenVision RVM
+
+**AI-Based Intelligent Reverse Vending Machine with Single-Camera Object Validation, Weight-Based Green Coin Reward Generation and Multi-Directional Bottle Compression**
+
+![Status](https://img.shields.io/badge/Status-Prototype-00D4FF?style=flat-square&labelColor=0A192F)
+![Planned](https://img.shields.io/badge/Compression%20Mechanism-Proposed-1D4E89?style=flat-square&labelColor=0A192F)
+
+An intelligent recycling machine that automates PET bottle identification, validation and reward generation. AI-based object recognition is combined with physical sensor validation to improve recycling accuracy.
+
+**Implemented in the current prototype**
+- ESP32-based hardware control
+- Python AI application with YOLO object detection and OpenCV camera integration
+- HX711 load-cell interface for weight-based validation
+- IR sensor-based detection
+- Servo motor control and TFT display integration
+- Serial communication between Python and ESP32
+- Automated accept/reject logic and Green Coin reward generation
+
+**Proposed / future work**
+- Multi-directional bottle compression (mechanical development; **not yet built**)
+
+![ESP32](https://img.shields.io/badge/ESP32-0077B6?style=flat-square&labelColor=0A192F)
+![Python](https://img.shields.io/badge/Python-0077B6?style=flat-square&logo=python&logoColor=white&labelColor=0A192F)
+![YOLO](https://img.shields.io/badge/YOLO-0077B6?style=flat-square&labelColor=0A192F)
+![OpenCV](https://img.shields.io/badge/OpenCV-0077B6?style=flat-square&logo=opencv&logoColor=white&labelColor=0A192F)
+![HX711](https://img.shields.io/badge/HX711-0077B6?style=flat-square&labelColor=0A192F)
+
+[![Repository](https://img.shields.io/badge/View%20Repository-GreenVision%20RVM-00D4FF?style=for-the-badge&logo=github&logoColor=white&labelColor=0A192F)](REPLACE_ME_GREENVISION_REPO_URL)
+
+---
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### EnviroSense
+Embedded environmental monitoring system combining sensor-based data acquisition, network communication and local data management.
+
+- Arduino MKR WiFi 1010 with W5500 Ethernet module
+- Raspberry Pi 4 with MariaDB for local storage
+- React + Vite dashboard
+- Embedded sensor interfacing and Ethernet-based communication
+- Offline-capable data management
+
+<!-- Add a status badge here once you decide the accurate status -->
+
+![Arduino](https://img.shields.io/badge/Arduino-0077B6?style=flat-square&logo=arduino&logoColor=white&labelColor=0A192F)
+![W5500](https://img.shields.io/badge/W5500-0077B6?style=flat-square&labelColor=0A192F)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-0077B6?style=flat-square&logo=raspberrypi&logoColor=white&labelColor=0A192F)
+![MariaDB](https://img.shields.io/badge/MariaDB-0077B6?style=flat-square&logo=mariadb&logoColor=white&labelColor=0A192F)
+
+[Repository](REPLACE_ME_ENVIROSENSE_REPO_URL)
+
+</td>
+<td width="50%" valign="top">
+
+### Digital Stethoscope
+Hardware, signal processing and AI project for machine learning-based respiratory sound analysis.
+
+- ESP32 with dual MAX9814 microphone modules
+- Audio acquisition and noise reduction concepts
+- ICBHI respiratory sound dataset
+- CNN-based classification
+- Spring Boot, React and MySQL application layer
+
+<!-- Add a status badge here once you decide the accurate status -->
+
+![ESP32](https://img.shields.io/badge/ESP32-0077B6?style=flat-square&labelColor=0A192F)
+![MAX9814](https://img.shields.io/badge/MAX9814-0077B6?style=flat-square&labelColor=0A192F)
+![CNN](https://img.shields.io/badge/CNN-0077B6?style=flat-square&labelColor=0A192F)
+![ICBHI](https://img.shields.io/badge/ICBHI-0077B6?style=flat-square&labelColor=0A192F)
+
+[Repository](REPLACE_ME_STETHOSCOPE_REPO_URL)
+
+</td>
+</tr>
+</table>
+
+### Vibration Analysis System
+*Developed during the CSIR-CSIO internship*
+
+ESP32-S2-based vibration monitoring system with Python-based visualization and FFT-based signal analysis.
+
+- Vibration data acquisition on ESP32-S2
+- UART communication, Ethernet integration and TCP socket communication
+- Binary waveform transfer to a Python monitoring application
+- FFT-based analysis for validation
+
+![ESP32-S2](https://img.shields.io/badge/ESP32--S2-0077B6?style=flat-square&labelColor=0A192F)
+![UART](https://img.shields.io/badge/UART-0077B6?style=flat-square&labelColor=0A192F)
+![TCP](https://img.shields.io/badge/TCP-0077B6?style=flat-square&labelColor=0A192F)
+![FFT](https://img.shields.io/badge/FFT-0077B6?style=flat-square&labelColor=0A192F)
+![Python](https://img.shields.io/badge/Python-0077B6?style=flat-square&logo=python&logoColor=white&labelColor=0A192F)
+
+[Repository](REPLACE_ME_VIBRATION_REPO_URL)
+
+---
+
+## Currently Learning
+
+These are **active learning goals**, not areas of professional experience.
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dhyan-santhosh-k-342a20333/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Dhyansanthosh)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dhyandhayn833@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-2EA3F7?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-tan-alpha-59.vercel.app/)
+![STM32](https://img.shields.io/badge/STM32-Learning-1D4E89?style=for-the-badge&labelColor=0A192F)
+![ARM](https://img.shields.io/badge/ARM%20Cortex--M-Learning-1D4E89?style=for-the-badge&labelColor=0A192F)
+![FreeRTOS](https://img.shields.io/badge/FreeRTOS-Learning-1D4E89?style=for-the-badge&labelColor=0A192F)
+![CAN](https://img.shields.io/badge/CAN-Learning-1D4E89?style=for-the-badge&labelColor=0A192F)
 
 </div>
 
-<br/>
+- STM32 microcontrollers and ARM Cortex-M architecture
+- Register-level programming
+- FreeRTOS and Real-Time Operating Systems
+- Embedded Linux
+- CAN communication
+- Firmware architecture
+- Hardware debugging
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,100:2EA3F7&height=120&section=footer" width="100%"/>
+---
+
+## Supporting Software Skills
 
 <div align="center">
 
-**⭐️ From [Dhyan Santhosh](https://github.com/Dhyansanthosh) — Thanks for visiting my profile!**
+<img src="https://skillicons.dev/icons?i=java,js,spring,react,vite,mysql,mariadb,sqlite&theme=dark" alt="Supporting software skills" />
+
+</div>
+
+Used to build dashboards, backends and data layers around embedded projects.
+
+---
+
+## GitHub Analytics
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Dhyansanthosh&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00D4FF&icon_color=0077B6&text_color=C9D1D9" alt="GitHub stats" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dhyansanthosh&layout=compact&hide_border=true&bg_color=0D1117&title_color=00D4FF&text_color=C9D1D9" alt="Top languages" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=Dhyansanthosh&theme=dark&hide_border=true&background=0D1117&ring=00D4FF&fire=0077B6&currStreakLabel=00D4FF" alt="GitHub streak" />
+
+<br/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=Dhyansanthosh&theme=darkhub&no-frame=true&no-bg=true&row=1&column=7" alt="GitHub trophies" />
+
+</div>
+
+---
+
+## Contribution Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Dhyansanthosh&bg_color=0D1117&color=00D4FF&line=0077B6&point=FFFFFF&area=true&area_color=0077B6&hide_border=true" alt="Contribution graph" width="100%" />
+
+</div>
+
+---
+
+## Contact
+
+<div align="center">
+
+[![Email](https://img.shields.io/badge/Email-REPLACE__ME-0077B6?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0A192F)](mailto:REPLACE_ME_EMAIL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B6?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0A192F)](REPLACE_ME_LINKEDIN_URL)
+[![GitHub](https://img.shields.io/badge/GitHub-Dhyansanthosh-00D4FF?style=for-the-badge&logo=github&logoColor=white&labelColor=0A192F)](https://github.com/Dhyansanthosh)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:0077B6,100:0A192F&height=110&section=footer" width="100%" alt="footer" />
 
 </div>
